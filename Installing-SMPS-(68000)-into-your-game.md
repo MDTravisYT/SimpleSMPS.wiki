@@ -69,3 +69,6 @@ cd ../..
    * `$E1` stops all sound effects except back sound effects.
    * `$E2` stops all back sound effects, but keeps standard sound effects playing.
    * You can define more "utility sounds" at `utltb` in `cnt.asm`.
+
+## Don't like where the RAM is?
+ * You can change where SMPS's RAM is at by changing `sound_ram` in `eq.lib`. By default, it ls located at $D300.
