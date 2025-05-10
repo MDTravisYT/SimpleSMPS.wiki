@@ -1,1 +1,1 @@
-Welcome to the SimpleSMPS wiki!
+# [Installing SMPS (68000) into your game](https://github.com/MDTravisYT/SimpleSMPS/wiki/Installing-SMPS-(68000)-into-your-game)
