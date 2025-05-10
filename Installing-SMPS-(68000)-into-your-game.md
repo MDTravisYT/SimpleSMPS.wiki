@@ -60,7 +60,7 @@ cd ../..
  * Move a byte corresponding to the sound ID you'd like to play into one of these buffers. This should play a sound.
    * `$80` - `$9F` is music. Two music tracks cannot play on top of each other, and always plays at the start of the song if poked.
    * `$A0` - `$CF` are sound effects. These can play over music tracks, and can play on top of each other given if they use different channels.
-   * `$D0` - `$DF` are "back" sound effects. These are special sound effects with that can be effected differently from normal sound effects. What was mentioned with sound effects before apply here too, but they are not effected by the "stop sound" command (see next section).
+   * `$D0` - `$DF` are "back" sound effects. These are special sound effects with that can be effected differently from normal sound effects. What was mentioned with sound effects before apply here too, but they are not effected by the "stop sound effect" command (see next section).
 
 ## Stopping a sound
  * By default, SMPS has three commands for stopping sounds, all assigned to sound IDs.
