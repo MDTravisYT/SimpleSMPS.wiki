@@ -51,3 +51,19 @@ cd ../..
 	(your code)
 	z80bus_off
 ```
+
+## Playing a sound
+ * SMPS has three buffers, all three being a single byte. This byte you move into it corresponds to the sound ID you want.
+   * `sound_ram+buf1`
+   * `sound_ram+buf2`
+   * `sound_ram+buf3`
+ * Move a byte corresponding to the sound ID you'd like to play into one of these buffers. This should play a sound.
+   * `$80` - `$9F` is music. Two music tracks cannot play on top of each other, and always plays at the start of the song if poked.
+   * `$A0` - `$CF` are sound effects. These can play over music tracks, and can play on top of each other given if they use different channels.
+   * `$D0` - `$DF` are "back" sound effects. These are sound effects that constantly loop. What was mentioned with sound effects before apply here too, but they are not effected by the "stop sound" command (see next section).
+
+## Stopping a sound
+ * By default, SMPS has three commands for stopping sounds, all assigned to sound IDs.
+   * `$E0` stops all sound effects, and fades out the currently playing music track.
+   * `$E1` stops all sound effects except back sound effects.
+   * `$E2` stops all back sound effects, but keeps standard sound effects playing.
